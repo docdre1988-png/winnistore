@@ -538,6 +538,49 @@ body:has(dialog[open]) .whatsapp-float { visibility: hidden; }
   .description-toggle { font-size: 14px; }
 }
 
-/* WhatsApp en la navegación. */
-.nav-socials .social-whatsapp { background: #128c4a; }
-.nav-socials .social-whatsapp:hover { background: #0e743d; }
+/* WhatsApp: botón con texto en escritorio y acceso compacto en móvil. */
+header { column-gap: 20px; }
+header #open-cart { display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
+.nav-socials { flex-shrink: 0; }
+.nav-socials .social-whatsapp {
+  min-width: 144px;
+  min-height: 46px;
+  padding: 10px 20px;
+  gap: 9px;
+  border-radius: 12px;
+  background: #128c4a;
+  color: #fff;
+  box-shadow: 0 3px 10px #128c4a18;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+.nav-socials .social-whatsapp .social-brand-icon { width: 24px; height: 24px; flex-basis: 24px; }
+.nav-socials .social-whatsapp:hover { background: #0e743d; color: #fff; box-shadow: 0 4px 12px #128c4a28; }
+@media (min-width: 761px) and (max-width: 960px) {
+  header { column-gap: 14px; }
+  header .brand img { width: 68px; height: 68px; }
+  header > nav { gap: 14px; }
+  header > nav > a { font-size: 13px; }
+  .nav-socials { padding-left: 12px; }
+  .nav-socials .social-whatsapp { min-width: 126px; padding-inline: 14px; }
+  header .bag-label { display: none; }
+  header #open-cart { padding-inline: 12px; }
+}
+@media (max-width: 760px) {
+  header { padding: 12px 16px; gap: 12px; }
+  header .brand img { width: 56px; height: 56px; }
+  header > nav { justify-content: flex-end; gap: 12px; }
+  header > nav > a[href='#catalogo'] { margin-inline: auto; padding-block: 12px; line-height: 20px; }
+  .nav-socials { padding: 0; border: 0; gap: 0; }
+  .nav-socials .social-whatsapp { width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 10px; gap: 0; border-radius: 12px; }
+  .nav-socials .nav-whatsapp-label { display: none; }
+  header #open-cart { height: 44px; min-height: 44px; padding: 10px; gap: 7px; border-radius: 12px; }
+  header #count { min-width: 22px; min-height: 22px; padding: 2px 5px; font-size: 11px; }
+}
+@media (max-width: 360px) {
+  header { padding-inline: 12px; gap: 10px; }
+  header > nav { gap: 10px; }
+  header #open-cart { padding-inline: 8px; }
+}
