@@ -559,10 +559,10 @@ header #open-cart { display: inline-flex; align-items: center; justify-content: 
 .nav-socials .social-whatsapp .social-brand-icon { width: 24px; height: 24px; flex-basis: 24px; }
 .nav-socials .social-whatsapp:hover { background: #0e743d; color: #fff; box-shadow: 0 4px 12px #128c4a28; }
 @media (min-width: 761px) and (max-width: 960px) {
-  header { column-gap: 14px; }
+  header { column-gap: 10px; }
   header .brand img { width: 68px; height: 68px; }
-  header > nav { gap: 14px; }
-  header > nav > a { font-size: 13px; }
+  header > nav { gap: 10px; }
+  header > nav > a { font-size: 12px; }
   .nav-socials { padding-left: 12px; }
   .nav-socials .social-whatsapp { min-width: 126px; padding-inline: 14px; }
   header .bag-label { display: none; }
