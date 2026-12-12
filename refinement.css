@@ -584,3 +584,10 @@ header #open-cart { display: inline-flex; align-items: center; justify-content: 
   header > nav { gap: 10px; }
   header #open-cart { padding-inline: 8px; }
 }
+
+/* Acciones alineadas a la derecha solo en escritorio. */
+@media (min-width: 761px) {
+  header > .brand, header #open-cart { flex-shrink: 0; }
+  header > nav { flex: 1 1 auto; min-width: 0; }
+  header > nav > a:first-child, header .nav-socials { margin-left: auto; }
+}
